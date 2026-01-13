@@ -1,7 +1,7 @@
 Some items have unique ways to craft them.
 
 # Red Hot Items
-Must be cooked on a campfire. To cool Red Hot Items, quench them in a cauldron with water. If these Red Hot Items are in your inventory, they will set you on fire, so be quick.
+Obtianed by cooking the base item on a campfire. To cool Red Hot Items, quench them in a cauldron with water. If these Red Hot Items are in your inventory, they will set you on fire, so be quick.
 
 # Void String
 Drop string on top of an End Portal Frame block.
