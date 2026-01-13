@@ -1,7 +1,7 @@
 Some items have unique ways to craft them.
 
 # Red Hot Items
-Obtianed by cooking the base item on a campfire. To cool Red Hot Items, quench them in a cauldron with water. If these Red Hot Items are in your inventory, they will set you on fire, so be quick.
+Obtained by cooking the base item on a campfire. To cool Red Hot Items, quench them in a cauldron with water. If these Red Hot Items are in your inventory, they will set you on fire, so be quick.
 
 # Red Hot Plates
 Obtained by dropping an anvil on top of the respective Red Hot Ingot.
