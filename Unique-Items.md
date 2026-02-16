@@ -78,7 +78,7 @@ Upon the use of each stone, the player's inventory will be shuffled.
 Can riptide anywhere any time... just backwards. Gives 3 seconds of slow falling after riptide.
 
 # Katana
-Can parry attacks. [Right-Click] to block and absorb damage. Damage stored caps out at 25. The next hit the player does will have the stored damage added. 
+Can parry attacks. [Right-Click] to block and absorb damage. Damage stored caps out at 10. The next hit the player does will have the stored damage added. 
 
 Parry window is indicated by a bar and depletes in 2.5 seconds. It takes 5 seconds to recharge to full. If the bar is depleted, the player cannot parry until the bar is fully charged again.
 
